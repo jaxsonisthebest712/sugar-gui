@@ -1,0 +1,355 @@
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local DecalSpammer = Instance.new("TextButton")
+local skybox = Instance.new("TextButton")
+local TextLabel = Instance.new("TextLabel")
+local ToadRoast = Instance.new("TextButton")
+local Music = Instance.new("TextButton")
+local Hint = Instance.new("TextButton")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Frame.Parent = ScreenGui
+Frame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.57375133, 119, 0.122697853, 34)
+Frame.Size = UDim2.new(0, 313, 0, 320)
+
+DecalSpammer.Name = "Decal Spammer"
+DecalSpammer.Parent = Frame
+DecalSpammer.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+DecalSpammer.BorderColor3 = Color3.fromRGB(0, 0, 0)
+DecalSpammer.BorderSizePixel = 0
+DecalSpammer.Position = UDim2.new(0, 0, 0.184375003, 0)
+DecalSpammer.Size = UDim2.new(0, 138, 0, 45)
+DecalSpammer.Font = Enum.Font.SourceSans
+DecalSpammer.Text = "Decal"
+DecalSpammer.TextColor3 = Color3.fromRGB(0, 0, 0)
+DecalSpammer.TextScaled = true
+DecalSpammer.TextSize = 14.000
+DecalSpammer.TextWrapped = true
+
+skybox.Name = "skybox"
+skybox.Parent = Frame
+skybox.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+skybox.BorderColor3 = Color3.fromRGB(0, 0, 0)
+skybox.BorderSizePixel = 0
+skybox.Position = UDim2.new(0, 0, 0.346875012, 0)
+skybox.Size = UDim2.new(0, 147, 0, 43)
+skybox.Font = Enum.Font.SourceSans
+skybox.Text = "Skybox"
+skybox.TextColor3 = Color3.fromRGB(0, 0, 0)
+skybox.TextScaled = true
+skybox.TextSize = 14.000
+skybox.TextWrapped = true
+
+TextLabel.Parent = Frame
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.108626202, 0, 0, 0)
+TextLabel.Size = UDim2.new(0, 244, 0, 50)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "sugar gui"
+TextLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+
+ToadRoast.Name = "ToadRoast"
+ToadRoast.Parent = Frame
+ToadRoast.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ToadRoast.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ToadRoast.BorderSizePixel = 0
+ToadRoast.Position = UDim2.new(0, 0, 0.5, 0)
+ToadRoast.Size = UDim2.new(0, 153, 0, 50)
+ToadRoast.Font = Enum.Font.SourceSans
+ToadRoast.Text = "ToadRoast"
+ToadRoast.TextColor3 = Color3.fromRGB(0, 0, 0)
+ToadRoast.TextScaled = true
+ToadRoast.TextSize = 14.000
+ToadRoast.TextWrapped = true
+
+Music.Name = "Music"
+Music.Parent = Frame
+Music.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Music.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Music.BorderSizePixel = 0
+Music.Position = UDim2.new(0.383386582, 0, 0.174999997, 0)
+Music.Size = UDim2.new(0, 193, 0, 50)
+Music.Font = Enum.Font.SourceSans
+Music.Text = "Music"
+Music.TextColor3 = Color3.fromRGB(0, 0, 0)
+Music.TextScaled = true
+Music.TextSize = 14.000
+Music.TextWrapped = true
+
+Hint.Name = "Hint"
+Hint.Parent = Frame
+Hint.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Hint.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Hint.BorderSizePixel = 0
+Hint.Position = UDim2.new(0, 0, 0.65625, 0)
+Hint.Size = UDim2.new(0, 147, 0, 48)
+Hint.Font = Enum.Font.SourceSans
+Hint.Text = "Hint"
+Hint.TextColor3 = Color3.fromRGB(0, 0, 0)
+Hint.TextScaled = true
+Hint.TextSize = 14.000
+Hint.TextWrapped = true
+
+-- Scripts:
+
+local function RVTXC_fake_script() -- DecalSpammer.SpammingScript 
+	local script = Instance.new('Script', DecalSpammer)
+
+	
+	function click()
+		function exPro(root)
+			for _, v in pairs(root:GetChildren()) do
+				if v:IsA("Decal") and v.Texture ~= "http://www.roblox.com/asset/?id=96537159160674" then
+					v.Parent = nil
+				elseif v:IsA("BasePart") then
+					v.Material = "Plastic"
+					v.Transparency = 0
+					local One = Instance.new("Decal", v)
+					local Two = Instance.new("Decal", v)
+					local Three = Instance.new("Decal", v)
+					local Four = Instance.new("Decal", v)
+					local Five = Instance.new("Decal", v)
+					local Six = Instance.new("Decal", v)
+					One.Texture = "http://www.roblox.com/asset/?id=96537159160674"
+					Two.Texture = "http://www.roblox.com/asset/?id=96537159160674"
+					Three.Texture ="http://www.roblox.com/asset/?id=96537159160674"
+					Four.Texture = "http://www.roblox.com/asset/?id=96537159160674"
+					Five.Texture = "http://www.roblox.com/asset/?id=96537159160674"
+					Six.Texture = "http://www.roblox.com/asset/?id=96537159160674"
+					One.Face = "Front"
+					Two.Face = "Back"
+					Three.Face = "Right"
+					Four.Face = "Left"
+					Five.Face = "Top"
+					Six.Face = "Bottom"
+				end
+				exPro(v)
+			end
+		end
+		function asdf(root)
+			for _, v in pairs(root:GetChildren()) do
+				asdf(v)
+			end
+		end
+		exPro(game.Workspace)
+		asdf(game.Workspace)
+	end
+	
+	script.Parent.MouseButton1Down:connect(click)
+	--tr00p made it
+end
+coroutine.wrap(RVTXC_fake_script)()
+local function GLLKYXN_fake_script() -- skybox.Script 
+	local script = Instance.new('Script', skybox)
+
+	local button = script.Parent
+	
+	-- This is the asset ID you want to use for the new Sky
+	local skyboxId = "rbxassetid://96537159160674"
+	
+	-- Function to create or update the Sky
+	local function changeSky()
+		local lighting = game:GetService("Lighting")
+	
+		-- Remove existing Sky objects
+		for _, obj in pairs(lighting:GetChildren()) do
+			if obj:IsA("Sky") then
+				obj:Destroy()
+			end
+		end
+	
+		-- Create a new Sky object
+		local newSky = Instance.new("Sky")
+		newSky.Name = "SUGAR"
+	
+		-- Set all 6 sides of the sky to the same image
+		newSky.SkyboxBk = skyboxId
+		newSky.SkyboxDn = skyboxId
+		newSky.SkyboxFt = skyboxId
+		newSky.SkyboxLf = skyboxId
+		newSky.SkyboxRt = skyboxId
+		newSky.SkyboxUp = skyboxId
+	
+		-- Parent it to Lighting
+		newSky.Parent = lighting
+	end
+	
+	-- Connect the button click to the function
+	button.MouseButton1Click:Connect(changeSky)
+	
+end
+coroutine.wrap(GLLKYXN_fake_script)()
+local function UZLRTEZ_fake_script() -- ToadRoast.Script 
+	local script = Instance.new('Script', ToadRoast)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+	--[[
+		WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+	]]
+	--[[
+		WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+	]]
+	
+		wait(0)
+		math.randomseed(tick() % 1 * 1e6)
+	
+		local noises = {
+			'rbxassetid://230287740',
+			'rbxassetid://271787597',
+			'rbxassetid://153752123',
+			'rbxassetid://271787503'
+		}
+	
+		-- Coroutine: Sky Spammer
+		local sky = coroutine.create(function()
+			while wait(0.3) do
+				local s = Instance.new("Sky", game.Lighting)
+				local skyId = "rbxassetid://201208408"
+				s.SkyboxBk, s.SkyboxDn, s.SkyboxFt, s.SkyboxLf, s.SkyboxRt, s.SkyboxUp = skyId, skyId, skyId, skyId, skyId, skyId
+				s.CelestialBodiesShown = false
+			end
+		end)
+	
+		-- Coroutine: Delete All Models
+		local del = coroutine.create(function()
+			while wait(0.3) do
+				for _, v in pairs(workspace:GetChildren()) do
+					if v:IsA("Model") then
+						v:Destroy()
+					end
+				end
+			end
+		end)
+	
+		-- Coroutine: Loud Looping Sound
+		local sound = coroutine.create(function()
+			local a = Instance.new("Sound", workspace)
+			a.SoundId = "rbxassetid://79999206651848"
+			a.Name = "RAINING MEN"
+			a.Volume = 9999999999999999999999999999999999999999999999999999999999
+			a.Pitch = 0.22
+			a.Looped = true
+			a:Play()
+			while wait(0.2) do
+				if not workspace:FindFirstChild("RAINING MEN") then
+					local newSound = Instance.new("Sound", workspace)
+					newSound.SoundId = "rbxassetid://79999206651848"
+					newSound.Name = "RAINING MEN"
+					newSound.Volume = 9999999999999999999999999999999999999999999999999999999999
+					newSound.Pitch = 0.22
+					newSound.Looped = true
+					newSound:Play()
+				end
+			end
+		end)
+	
+		-- Coroutine: Message Spammer
+		local msg = coroutine.create(function()
+			while wait(0.4) do
+				local m = Instance.new("Message", workspace)
+				m.Text = "Get toadroasted you bacon-haired bozos"
+				wait(0.4)
+				m:Destroy()
+			end
+		end)
+	
+		-- Coroutine: Rain Toads
+		local rain = coroutine.create(function()
+			while wait(0.3) do
+				local part = Instance.new("Part", workspace)
+				part.Name = "Meshes/toad (3)"
+				part.CanCollide = false
+				part.Size = Vector3.new(440, 530, 380)
+				part.Position = Vector3.new(math.random(-3000, 1000), math.random(1, 3000), math.random(-3000, 3000))
+	
+				local mesh = Instance.new("SpecialMesh", part)
+				mesh.MeshType = Enum.MeshType.FileMesh
+				mesh.MeshId = "rbxassetid://7234998844"
+				mesh.TextureId = "rbxassetid://1009824086"
+	
+				local s = Instance.new("Sound", workspace)
+				s.SoundId = noises[math.random(1, #noises)]
+				s.Volume = 1
+				s:Play()
+				s.Ended:Connect(function()
+					s:Destroy()
+				end)
+			end
+		end)
+	
+		coroutine.resume(sky)
+		coroutine.resume(del)
+		coroutine.resume(sound)
+		coroutine.resume(msg)
+		coroutine.resume(rain)
+	
+		-- Hint Message at the Bottom Forever
+		local h = Instance.new("Hint", workspace)
+		h.Text = "Get toadroasted you bacon-haired bozos"
+		wait(math.huge)	
+	end)
+end
+coroutine.wrap(UZLRTEZ_fake_script)()
+local function YTGT_fake_script() -- Music.Script 
+	local script = Instance.new('Script', Music)
+
+	local button = script.Parent
+	
+	-- Customize your SoundId here (just the number part)
+	local soundId = 88009548512702  -- Replace with your desired Sound ID
+	
+	-- Create the sound dynamically
+	local sound = Instance.new("Sound")
+	sound.SoundId = "rbxassetid://" .. soundId
+	sound.Volume = 10
+	sound.Looped = true
+	sound.PlaybackSpeed = 0.299 --keep it like this if you want snoop dog bc it will sound sped up
+	sound.Parent = workspace
+	
+	-- 🌀 Add distortion effect
+	local distortion = Instance.new("DistortionSoundEffect")
+	distortion.Level = 0.8 -- Range is 0 (no distortion) to 1 (max distortion)
+	distortion.Parent = sound
+	
+	-- Toggle sound playback on button click
+	button.MouseButton1Click:Connect(function()
+		if sound.IsPlaying then
+			sound:Stop()
+		else
+			sound:Play()
+		end
+	end)
+end
+coroutine.wrap(YTGT_fake_script)()
+local function MDZKOST_fake_script() -- Hint.Script 
+	local script = Instance.new('Script', Hint)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local hint = Instance.new("Hint")
+		hint.Text = "TEAM SUGAR JOIN TODAY! LOLOLOLOL"
+		hint.Parent = game.Workspace
+	
+		-- Optional: remove the hint after 5 seconds
+		task.delay(8598, function()
+			
+		end)
+	end)
+	
+end
+coroutine.wrap(MDZKOST_fake_script)()
